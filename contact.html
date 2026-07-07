@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Контакты | NeuroHorizon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a href="index.html" class="logo"><span class="logo-mark"></span>NeuroHorizon</a>
+    <nav class="navlinks">
+      <a href="index.html">Главная</a>
+      <a href="future.html">Будущее ИИ</a>
+      <a href="technologies.html">Технологии</a>
+      <a href="blog.html">Журнал</a>
+      <a href="contact.html">Контакты</a>
+    </nav>
+    <div class="nav-cta">
+      <button class="menu-toggle" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+      <a href="future.html" class="btn btn-ghost">Таймлайн 2026–2045</a>
+      <a href="contact.html" class="btn btn-primary">Связаться</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero wrap" style="padding-bottom:20px;">
+  <div class="eyebrow">связь · обратная связь</div>
+  <h1>Есть вопрос о будущем ИИ?</h1>
+  <p class="lead">Напишите нам — отвечаем лично, без ботов и шаблонных ответов.</p>
+</section>
+
+<section class="section wrap" style="padding-top:20px;">
+  <div class="grid-2" style="align-items:start;">
+
+    <div class="form-panel">
+      <form id="contact-form" novalidate>
+        <div class="form-row">
+          <label for="field-name">Имя</label>
+          <input type="text" id="field-name" placeholder="Как к вам обращаться">
+          <div class="form-error">Введите имя (минимум 2 символа).</div>
+        </div>
+        <div class="form-row">
+          <label for="field-email">Email</label>
+          <input type="email" id="field-email" placeholder="you@example.com">
+          <div class="form-error">Введите корректный email.</div>
+        </div>
+        <div class="form-row">
+          <label for="field-topic">Тема</label>
+          <select id="field-topic">
+            <option>Общий вопрос</option>
+            <option>Сотрудничество</option>
+            <option>Ошибка на сайте</option>
+            <option>Предложение материала</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="field-message">Сообщение</label>
+          <textarea id="field-message" placeholder="Расскажите подробнее..."></textarea>
+          <div class="form-error">Сообщение должно содержать хотя бы 10 символов.</div>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Отправить сообщение</button>
+        <div id="form-msg" class="form-msg"></div>
+      </form>
+    </div>
+
+    <div>
+      <div class="card" style="margin-bottom:20px;">
+        <h3>Прямая связь</h3>
+        <p style="margin-top:10px;">почта: hello@neurohorizon.example<br>телеграм: @neurohorizon</p>
+      </div>
+      <div class="card">
+        <h3>Для СМИ</h3>
+        <p style="margin-top:10px;">По вопросам цитирования и комментариев эксперта — press@neurohorizon.example</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="section wrap" id="faq">
+  <div class="section-head">
+    <div class="tag">faq <span class="yr">/ частые вопросы</span></div>
+    <h2>Частые вопросы</h2>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-q">Откуда вы берёте прогнозы о будущем ИИ?<span class="plus">+</span></button>
+    <div class="faq-a">Мы опираемся на исследования лабораторий, публикации в рецензируемых журналах и открытые дорожные карты крупных ИИ-компаний, сверяя разные источники между собой.</div>
+  </div>
+  <div class="faq-item">
+    <button class="faq-q">Можно ли предложить тему для статьи?<span class="plus">+</span></button>
+    <div class="faq-a">Да, напишите нам через форму выше, выбрав тему «Предложение материала» — мы читаем каждое сообщение.</div>
+  </div>
+  <div class="faq-item">
+    <button class="faq-q">Вы даёте инвестиционные или финансовые советы?<span class="plus">+</span></button>
+    <div class="faq-a">Нет, NeuroHorizon — исключительно образовательный и аналитический проект о технологиях, а не источник финансовых рекомендаций.</div>
+  </div>
+  <div class="faq-item">
+    <button class="faq-q">Как часто выходят новые материалы?<span class="plus">+</span></button>
+    <div class="faq-a">Обычно один-два разбора в неделю — мы предпочитаем качество частоте публикаций.</div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="index.html" class="logo"><span class="logo-mark"></span>NeuroHorizon</a>
+        <p>Медиа о том, каким будет мир под влиянием искусственного интеллекта — честно, по фактам, без шумихи.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Разделы</h4>
+        <a href="future.html">Будущее ИИ</a>
+        <a href="technologies.html">Технологии</a>
+        <a href="blog.html">Журнал</a>
+      </div>
+      <div class="foot-col">
+        <h4>О проекте</h4>
+        <a href="contact.html">Контакты</a>
+        <a href="contact.html#faq">Частые вопросы</a>
+      </div>
+      <div class="foot-col">
+        <h4>Соцсети</h4>
+        <a href="#">Telegram</a>
+        <a href="#">X (Twitter)</a>
+        <a href="#">YouTube</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 NeuroHorizon.</span>
+      <span>signal_status = "online"</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" aria-label="Наверх">↑</button>
+<script src="script.js"></script>
+</body>
+</html>
